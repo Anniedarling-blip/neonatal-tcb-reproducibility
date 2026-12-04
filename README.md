@@ -32,4 +32,5 @@ The matched-model baseline produced by `scripts/run_simulation.py` yields **MAE 
 
 - **License:** MIT License (see `LICENSE` file in this repository).
 - **Repository:** https://github.com/Anniedarling-blip/neonatal-tcb-reproducibility
+- **Zenodo DOI:** [10.5281/zenodo.24833706](https://doi.org/10.5281/zenodo.24833706)
 - **Manuscript:** Public repository released alongside the OAIC'26 manuscript (*AI-Assisted Wearable Non-Invasive Neonatal Bilirubin Monitoring*).
